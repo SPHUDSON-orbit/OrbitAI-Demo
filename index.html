@@ -60,6 +60,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .spin{transform-origin:260px 260px;animation:spin 38s linear infinite}
 .spin2{transform-origin:260px 260px;animation:spin 26s linear infinite reverse}
 .spin3{transform-origin:260px 260px;animation:spin 18s linear infinite}
+.spin4{transform-origin:260px 260px;animation:spin 48s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 .tag{position:absolute;font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em;color:#cfe3f6;background:rgba(18,26,38,.88);border:1px solid #2a3a50;border-radius:8px;padding:6px 10px;white-space:nowrap}
 </style>
@@ -70,7 +71,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <p>Pick a business below to meet its AI receptionist. Each demo has its own website and phone number, so you can show a customer exactly how their calls would be answered.</p>
     <div class="row"><a class="btn p" href="#demos">Explore the demos</a><a class="btn g" href="#how">How to run a demo</a></div>
   </div>
-  <div class="orbit" aria-label="Orbit AI rings with three AI receptionists in orbit">
+  <div class="orbit" aria-label="Orbit AI rings with four AI receptionists in orbit">
     <svg viewBox="0 0 520 520" aria-hidden="true">
       <defs>
         <radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1e90e6" stop-opacity=".55"/><stop offset="1" stop-color="#1e90e6" stop-opacity="0"/></radialGradient>
@@ -84,10 +85,12 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
       <g class="spin"><circle cx="260" cy="24" r="9" fill="#1e90e6"/><circle cx="260" cy="24" r="18" fill="#1e90e6" opacity=".18"/></g>
       <g class="spin2"><circle cx="260" cy="440" r="8" fill="#ffffff"/><circle cx="260" cy="440" r="16" fill="#ffffff" opacity=".14"/></g>
       <g class="spin3"><circle cx="156" cy="260" r="7" fill="#d6ad5a"/><circle cx="156" cy="260" r="14" fill="#d6ad5a" opacity=".18"/></g>
+      <g class="spin4"><circle cx="260" cy="496" r="8" fill="#e0996b"/><circle cx="260" cy="496" r="16" fill="#e0996b" opacity=".18"/></g>
     </svg>
     <span class="tag" style="left:2%;top:14%">Dan · Charters</span>
     <span class="tag" style="right:0;bottom:16%">Tara · Healthcare</span>
     <span class="tag" style="left:0;bottom:30%">Rebecca · Legal</span>
+    <span class="tag" style="right:2%;top:22%">Ava · Restaurant</span>
   </div>
 </div></header>
 
@@ -203,6 +206,38 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
       </div>
     </article>
 
+    <article class="demo">
+      <div class="shot">
+        <svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2419"/><stop offset=".65" stop-color="#7a4429"/><stop offset="1" stop-color="#c9875a"/></linearGradient>
+          <radialGradient id="pan" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#e0996b"/><stop offset=".6" stop-color="#b5653a"/><stop offset="1" stop-color="#6e3418"/></radialGradient></defs>
+          <rect width="640" height="320" fill="url(#s4)"/>
+          <g fill="#ffd98a" opacity=".85"><circle cx="110" cy="70" r="5"/><circle cx="200" cy="52" r="4"/><circle cx="450" cy="60" r="5"/><circle cx="540" cy="80" r="4"/></g>
+          <g stroke="#ffd98a" stroke-opacity=".4" stroke-width="1.5"><path d="M110 0v65M200 0v48M450 0v55M540 0v76"/></g>
+          <rect y="236" width="640" height="84" fill="#2a1a12"/><rect y="236" width="640" height="6" fill="#4a2e20"/>
+          <ellipse cx="320" cy="214" rx="132" ry="34" fill="#1d120c" opacity=".5"/>
+          <ellipse cx="310" cy="196" rx="120" ry="40" fill="url(#pan)"/>
+          <ellipse cx="310" cy="190" rx="98" ry="28" fill="#3b2216"/>
+          <rect x="420" y="182" width="120" height="16" rx="8" fill="#8a4524"/>
+          <g fill="#f3c463"><ellipse cx="280" cy="186" rx="22" ry="9"/><ellipse cx="332" cy="192" rx="20" ry="8"/></g>
+          <g fill="#6fa35a"><circle cx="306" cy="180" r="5"/><circle cx="352" cy="184" r="4"/><circle cx="262" cy="192" r="4"/></g>
+          <g stroke="#f6ecd4" stroke-opacity=".55" stroke-width="3" fill="none" stroke-linecap="round"><path d="M280 150c-8-14 8-22 0-36"/><path d="M312 146c-8-14 8-22 0-36"/><path d="M344 150c-8-14 8-22 0-36"/></g>
+        </svg>
+        <span class="vert">Restaurant</span>
+      </div>
+      <div class="body">
+        <h3>The Copper Skillet</h3>
+        <div class="agent"><div class="av" style="background:#b5653a">A</div><div><b>Meet Ava</b><span>Warm, friendly and efficient restaurant host</span></div></div>
+        <ul class="feats">
+          <li>Answers menu, price and hours questions from the FAQ</li>
+          <li>Books tables and takes takeaway orders for a kitchen callback</li>
+          <li>Never promises a dish is allergen-free, and passes allergy questions to the team</li>
+        </ul>
+        <div class="phone">Call Ava · (571) 586-7375</div>
+        <div class="actions"><a class="btn p" href="the-copper-skillet.html">Open demo site</a><a class="btn g" href="tel:+15715867375">Call Ava</a></div>
+      </div>
+    </article>
+
     <div class="soon"><b>More verticals coming soon</b>New AI receptionist demos will appear here as they launch.</div>
   </div>
 </div></section>
@@ -245,6 +280,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <div class="row2"><b>Dan</b><span>Charters · routes to teams and staff</span></div>
     <div class="row2"><b>Tara</b><span>Healthcare · books and answers</span></div>
     <div class="row2"><b>Rebecca</b><span>Legal · books, cancels and answers</span></div>
+    <div class="row2"><b>Ava</b><span>Restaurant · books, takes orders and answers</span></div>
     <div class="row2"><b>Next</b><span>More verticals on the way</span></div>
   </div>
 </div></section>
