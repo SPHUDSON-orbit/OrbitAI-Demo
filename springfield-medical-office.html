@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Springfield Medical Office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, kind, reassuring; a neighborhood doctor's office that feels like it already knows you.
+   IDEA: the welcome desk: a bright, quiet waiting room with someone friendly at the window.
+   PICTURE: an illustrated, sunlit clinic front with Tara's greeting on a phone card.
+   COLOUR and TYPE: clinical white, medical blue, soft sky tint, one warm red for emergencies only; Plus Jakarta Sans.
+   LAYOUT: nav, hero, emergency strip, Tara, appointments, patient help, FAQ, request form, hours and contact, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1420);--ink:light-dark(#14243a,#e8eff8);--mute:light-dark(#53647a,#a3b3c7);--blue:light-dark(#0b64ad,#5aa5e6);--deep:light-dark(#0a3d6b,#10263f);--sky:light-dark(#eaf3fb,#13263b);--line:light-dark(#d6e2ee,#243a55);--card:light-dark(#ffffff,#0f1c2c);--red:light-dark(#c42b36,#ff6b74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.1;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.p{background:var(--blue);color:#fff}.btn.s{background:var(--sky);color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+.ph{color:var(--mute);font-style:italic}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="background:#0b0f15;color:#c9d4e3;font:500 14px/1.4 system-ui,sans-serif;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;border-bottom:1px solid #1f2a38">
+  <a href="index.html" style="color:#fff;text-decoration:none;font-weight:700">&larr; Orbit<span style="color:#1e90e6">AI</span> demos</a>
+  <span style="opacity:.75">You're viewing the Healthcare demo · AI receptionist: Tara</span>
+</div>
+
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;margin-right:auto}
+.logo svg{flex:none}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:500;font-size:16px}
+.links a{text-decoration:none;color:var(--mute);padding:6px 0}.links a:hover{color:var(--ink)}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:780px){.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="var(--blue)"/><path d="M14 8h6v6h6v6h-6v6h-6v-6H8v-6h6z" fill="#fff"/></svg>Springfield Medical Office</a>
+  <div class="links"><a href="#tara">Meet Tara</a><a href="#appointments">Appointments</a><a href="#patients">Patients</a><a href="#faq">FAQ</a><a href="#visit">Hours</a></div>
+  <a class="btn s" href="tel:+15715867331" style="white-space:nowrap">(571) 586-7331</a>
+  <a class="btn p" href="#book">Request an appointment</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(36px,6vw,80px) max(5vw,16px) clamp(28px,4vw,56px)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.hero p{font-size:19px;color:var(--mute);max-width:46ch;margin:16px 0 26px}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.mock{font-size:13px;color:var(--mute);margin-top:18px}
+.art{position:relative}
+.art svg{display:block;width:100%;height:auto;border-radius:24px}
+.call{position:absolute;left:clamp(-8px,-2vw,-24px);bottom:-18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;max-width:300px;box-shadow:0 20px 40px -20px rgba(10,61,107,.35)}
+.call b{display:flex;align-items:center;gap:8px;font-size:14px}
+.call b i{width:10px;height:10px;border-radius:50%;background:#2fb36b;box-shadow:0 0 0 4px rgba(47,179,107,.18)}
+.call p{margin:6px 0 0;font-size:15px;color:var(--ink);line-height:1.45}
+@media(max-width:600px){.call{position:static;margin-top:14px;max-width:none}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Care that starts with a kind hello</h1>
+    <p>Call or book with Springfield Medical Office and you'll be greeted by Tara, our friendly receptionist. She'll answer your questions, book your visit, or connect you with our front desk.</p>
+    <div class="row"><a class="btn p" href="#book">Request an appointment</a><a class="btn s" href="tel:+15715867331">Call (571) 586-7331</a></div>
+    <div class="mock">Mock website for demo purposes. Provider details are still to be added.</div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 640 440" role="img" aria-label="Illustration of a bright, welcoming medical office with trees and a blue cross sign">
+      <defs>
+        <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6f8"/><stop offset="1" stop-color="#f3f9fe"/></linearGradient>
+        <linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6eef6"/></linearGradient>
+        <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ccbef"/><stop offset="1" stop-color="#5d9fd6"/></linearGradient>
+      </defs>
+      <rect width="640" height="440" fill="url(#sk)"/>
+      <circle cx="520" cy="86" r="42" fill="#fff6dc"/>
+      <g fill="#ffffff" opacity=".9"><ellipse cx="150" cy="80" rx="54" ry="16"/><ellipse cx="190" cy="70" rx="38" ry="18"/><ellipse cx="420" cy="120" rx="44" ry="12"/></g>
+      <rect y="352" width="640" height="88" fill="#d9ebd3"/>
+      <rect x="0" y="372" width="640" height="10" fill="#c8e0c0"/>
+      <!-- building -->
+      <rect x="150" y="150" width="340" height="210" rx="8" fill="url(#wl)"/>
+      <rect x="150" y="150" width="340" height="210" rx="8" fill="none" stroke="#c9d8e6" stroke-width="2"/>
+      <rect x="140" y="136" width="360" height="22" rx="6" fill="#0b64ad"/>
+      <g fill="url(#gl)"><rect x="176" y="186" width="70" height="56" rx="6"/><rect x="394" y="186" width="70" height="56" rx="6"/><rect x="176" y="262" width="70" height="56" rx="6"/><rect x="394" y="262" width="70" height="56" rx="6"/></g>
+      <g stroke="#ffffff" stroke-width="3" opacity=".7"><path d="M211 186v56M429 186v56M211 262v56M429 262v56"/></g>
+      <rect x="276" y="250" width="88" height="110" rx="6" fill="#0a3d6b"/>
+      <rect x="284" y="258" width="34" height="94" rx="3" fill="url(#gl)"/><rect x="322" y="258" width="34" height="94" rx="3" fill="url(#gl)"/>
+      <rect x="262" y="350" width="116" height="12" rx="4" fill="#c9d8e6"/>
+      <!-- sign -->
+      <rect x="282" y="176" width="76" height="52" rx="10" fill="#ffffff" stroke="#0b64ad" stroke-width="3"/>
+      <path d="M314 186h12v10h10v12h-10v10h-12v-10h-10v-12h10z" fill="#0b64ad"/>
+      <!-- trees -->
+      <g><rect x="92" y="290" width="12" height="70" rx="4" fill="#8a6a4a"/><circle cx="98" cy="270" r="40" fill="#7fbf7a"/><circle cx="76" cy="292" r="26" fill="#6db068"/><circle cx="120" cy="290" r="24" fill="#8cca86"/></g>
+      <g><rect x="536" y="296" width="12" height="64" rx="4" fill="#8a6a4a"/><circle cx="542" cy="278" r="36" fill="#7fbf7a"/><circle cx="562" cy="298" r="22" fill="#6db068"/><circle cx="522" cy="296" r="22" fill="#8cca86"/></g>
+      <!-- path & bench -->
+      <path d="M290 362 L250 440 H390 L350 362Z" fill="#eef3ee"/>
+      <g fill="#0b64ad" opacity=".85"><rect x="428" y="336" width="54" height="6" rx="3"/><rect x="432" y="342" width="4" height="16"/><rect x="474" y="342" width="4" height="16"/></g>
+    </svg>
+    <div class="call" aria-label="Example greeting from Tara"><b><i></i>Tara · on the line</b><p>“Thank you for calling Springfield Medical Office, this is Tara. I'm happy to help.”</p></div>
+  </div>
+</div></header>
+
+<style>
+.alert{background:var(--deep);color:#fff;padding:16px max(5vw,16px)}
+.alert .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-size:16px}
+.alert b{display:inline-flex;align-items:center;gap:8px}
+.alert b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(196,43,54,.3)}
+</style>
+<section class="alert" aria-label="Emergency information"><div class="wrap">
+  <b>Medical emergency? Call 911.</b>
+  <span>Thinking about hurting yourself? Call or text 988, the Suicide and Crisis Lifeline.</span>
+</div></section>
+
+<style>
+.tara .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:860px){.tara .wrap{grid-template-columns:minmax(0,1fr)}}
+.tara p{color:var(--mute);max-width:56ch}
+.helps{display:grid;gap:14px;margin-top:22px}
+.help{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;background:var(--sky);border-radius:16px;padding:16px}
+.help svg{width:48px;height:48px}
+.help h3{font-size:18px;margin-bottom:2px}.help p{margin:0;font-size:15.5px}
+.promise{border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);background:var(--card)}
+.promise h3{font-size:22px;margin-bottom:14px}
+.promise ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.promise li{padding-left:30px;position:relative}
+.promise li::before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:6px;background:var(--blue);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 9.5l3 3 7-7' stroke='black' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat,linear-gradient(#000,#000)}
+.quote{margin:20px 0 0;padding:16px 18px;border-left:4px solid var(--blue);background:var(--sky);border-radius:0 12px 12px 0;font-size:16px}
+</style>
+<section class="band tara" id="tara"><div class="wrap">
+  <div>
+    <h2>Meet Tara, our receptionist</h2>
+    <p>Tara is our virtual receptionist. She answers when you call during office hours, and she's warm, patient and never in a hurry. If you're feeling unwell or worried, she'll take things one step at a time with you.</p>
+    <div class="helps">
+      <div class="help"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="var(--blue)"/><rect x="13" y="15" width="22" height="20" rx="3" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M13 21h22M19 12v6M29 12v6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><div><h3>Book an appointment</h3><p>She'll ask for your name, a short reason for the visit and a time that suits you, then read it back before booking and text you a confirmation.</p></div></div>
+      <div class="help"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="var(--blue)"/><circle cx="24" cy="24" r="11" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M21 21a3 3 0 1 1 4 2.8c-1 .4-1 1.2-1 2.2M24 30v.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg><div><h3>Answer your questions</h3><p>Office hours and common questions, answered from our approved information. If she doesn't know, she won't guess.</p></div></div>
+      <div class="help"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="var(--blue)"/><circle cx="19" cy="20" r="5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="31" cy="22" r="4" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M11 34c1-5 4-7 8-7s7 2 8 7M27 33c.6-3 2.6-4.5 4.5-4.5S35.5 30 36.5 33" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><h3>Connect you with our team</h3><p>Test results, billing, referrals or a word with the nurse: Tara puts you straight through to the front desk.</p></div></div>
+    </div>
+  </div>
+  <aside class="promise">
+    <h3>Tara's promise to every patient</h3>
+    <ul>
+      <li>Kind and unhurried, every call</li>
+      <li>Emergencies first: she'll always tell you to call 911</li>
+      <li>Your health information stays private; she never shares or confirms patient details</li>
+      <li>No medical advice or guesses; real questions go to real people</li>
+      <li>Only says you're booked once you truly are</li>
+    </ul>
+    <p class="quote">“I'm sorry you're not feeling well. Let's get you taken care of.”</p>
+  </aside>
+</div></section>
+
+<style>
+.appts{background:var(--sky)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:22px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.c h3{font-size:20px;margin-bottom:6px}.c p{margin:0;color:var(--mute);font-size:16px}
+.c .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);background:var(--sky);border-radius:99px;padding:2px 10px;margin-bottom:10px}
+</style>
+<section class="band appts" id="appointments"><div class="wrap">
+  <h2>Appointments</h2>
+  <p style="color:var(--mute);max-width:60ch;margin:0">Book a visit by calling during office hours, or send a request below and we'll be in touch. Tara can find the next available time for you.</p>
+  <div class="cards">
+    <div class="c"><span class="tag">Book with Tara</span><h3>Checkups and physicals</h3><p>Routine visits, scheduled at a time that works for you.</p></div>
+    <div class="c"><span class="tag">Book with Tara</span><h3>Sick visits</h3><p>Not feeling well? Tara will look for the next available appointment.</p></div>
+    <div class="c"><span class="tag">Video visit</span><h3>Telehealth visits</h3><p>Follow-ups, medication checks, minor illnesses and test result reviews by secure video.</p></div>
+    <div class="c"><span class="tag">Front desk</span><h3>Reschedule or cancel</h3><p>Need to change a visit? Tara will connect you with the front desk.</p></div>
+  </div>
+</div></section>
+
+<style>
+.pat .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:22px}
+.pat .g{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.pat .g b{display:block;font-size:17px;margin-bottom:4px}.pat .g span{color:var(--mute);font-size:15px}
+</style>
+<section class="band pat" id="patients"><div class="wrap">
+  <h2>Help for patients</h2>
+  <p style="color:var(--mute);max-width:60ch;margin:0">For anything about your care, our front desk team is here. Just call and ask Tara to connect you.</p>
+  <div class="grid">
+    <div class="g"><b>Prescription refills</b><span>Request through your pharmacy or the patient portal. Allow two business days.</span></div>
+    <div class="g"><b>Test and lab results</b><span>Results are shared by our clinical team, never by phone menu.</span></div>
+    <div class="g"><b>Billing and insurance</b><span>We accept most major plans. Call our billing department to confirm your coverage.</span></div>
+    <div class="g"><b>Referrals</b><span>Help getting a referral to a specialist.</span></div>
+  </div>
+</div></section>
+
+<style>
+.faq{background:var(--sky)}
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-weight:600;font-size:18px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:26px;font-weight:500;color:var(--blue);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;max-width:64ch;color:var(--mute)}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Common questions</h2>
+  <details open><summary>What are your office hours?</summary><p>We're open Monday through Friday, 8 a.m. to 5:30 p.m. Eastern time. We're closed on weekends.</p></details>
+  <details><summary>What should I do in an emergency?</summary><p>If you have a medical emergency, hang up and call 911 right away. If you're thinking about hurting yourself, call or text 988 to reach the Suicide and Crisis Lifeline.</p></details>
+  <details><summary>Can Tara give me medical advice?</summary><p>No. Tara is our receptionist, so she won't assess symptoms or give medical advice. She'll book you a visit or connect you with our team.</p></details>
+  <details><summary>Where are you located?</summary><p>We're at 2210 Lakeline Boulevard, Suite 120, Austin, TX 78717.</p></details>
+  <details><summary>How do I get a prescription refill?</summary><p>The fastest way is to request the refill through your pharmacy, and they will send us the request electronically. You can also request it in the patient portal. Please allow two business days for refills to be processed, and keep in mind some medications require an office visit or recent lab work before they can be refilled.</p></details>
+  <details><summary>How do I get my test results?</summary><p>Call (571) 586-7331 during office hours and ask Tara for the front desk. Our team will take care of it.</p></details>
+  <details><summary>Do you offer telehealth or virtual visits?</summary><p>Yes, we offer video visits for things like follow-ups, medication checks, minor illnesses, and reviewing test results. Some visits, such as annual physicals and anything that needs an exam or labs, do need to be in person. We send a secure video link by text or email before your appointment.</p></details>
+  <details><summary>Will I get a confirmation when I book?</summary><p>Yes. When Tara books your appointment, she'll text you the date and time.</p></details>
+  <details><summary>What insurance do you accept?</summary><p>We accept most major plans, including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. We are not currently in network with Medicaid. Coverage can vary by specific plan, so we recommend confirming with the number on the back of your card, or calling our billing department to confirm.</p></details>
+  <details><summary>Are you accepting new patients?</summary><p>Please ask our front desk; they'll be happy to help. <span class="ph">(New-patient details to be added.)</span></p></details>
+</div></section>
+
+<style>
+.book .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
+.book p{color:var(--mute)}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;box-shadow:0 30px 60px -40px rgba(10,61,107,.35)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.note{font-size:14px;color:var(--mute);margin:0}
+#done{display:none;background:var(--sky);border-radius:12px;padding:14px 16px}
+</style>
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>Request an appointment</h2>
+    <p>Tell us a little about the visit you need and when works for you. Please don't include detailed medical information here; a short reason is all we need.</p>
+    <p><b style="color:var(--ink)">Prefer to talk?</b> Call <a href="tel:+15715867331" style="white-space:nowrap;color:var(--blue);font-weight:600">(571) 586-7331</a> during office hours and Tara will book it with you.</p>
+  </div>
+  <form id="f" novalidate>
+    <div class="two">
+      <label>Full name<input id="fn" autocomplete="name" required></label>
+      <label>Phone<input id="fp" type="tel" autocomplete="tel" required></label>
+    </div>
+    <div class="two">
+      <label>Type of visit<select id="ft"><option>Checkup or physical</option><option>Sick visit</option><option>Follow-up</option><option>Something else</option></select></label>
+      <label>Preferred date<input id="fd" type="date" required></label>
+    </div>
+    <label>Short reason for the visit<textarea id="fm" maxlength="200" placeholder="For example: annual checkup"></textarea></label>
+    <button class="btn p" type="submit">Send request</button>
+    <div id="done" role="status"></div>
+    <p class="note">Mock form: nothing is sent. Requests aren't appointments until our team confirms them.</p>
+  </form>
+</div></section>
+
+<style>
+.visit{background:var(--sky)}
+.visit .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:10px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.today td{font-weight:700;color:var(--blue)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:12px 0 0}
+.contact dt{color:var(--mute)}.contact dd{margin:0}
+</style>
+<section class="band visit" id="visit"><div class="wrap">
+  <div>
+    <h2>Office hours</h2>
+    <p style="margin:0 0 12px;color:var(--mute)">Eastern time. Tara answers whenever we're open.</p>
+    <table><tbody id="hrs"></tbody></table>
+  </div>
+  <div class="contact">
+    <h2 style="font-size:28px">Visit or call</h2>
+    <dl>
+      <dt>Address</dt><dd>2210 Lakeline Boulevard, Suite 120<br>Austin, TX 78717</dd>
+      <dt>Phone</dt><dd><a href="tel:+15715867331" style="white-space:nowrap;color:var(--blue);font-weight:600">(571) 586-7331</a></dd>
+      <dt>After hours</dt><dd>Tara shares our hours. For emergencies, call 911.</dd>
+      <dt>Providers</dt><dd class="ph">To be added</dd>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#d5e3f0;padding:32px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-size:18px}
+</style>
+<footer><div class="wrap">
+  <b>Springfield Medical Office</b>
+  <span>2210 Lakeline Boulevard, Suite 120, Austin, TX 78717 · <span style="white-space:nowrap">(571) 586-7331</span></span>
+  <span>Mon–Fri, 8 a.m.–5:30 p.m. Eastern · Emergencies: 911</span>
+  <span>Mock website for demo purposes</span>
+</div></footer>
+
+<script>
+{
+const H=[["Sunday",null],["Monday","8:00 am – 5:30 pm"],["Tuesday","8:00 am – 5:30 pm"],["Wednesday","8:00 am – 5:30 pm"],["Thursday","8:00 am – 5:30 pm"],["Friday","8:00 am – 5:30 pm"],["Saturday",null]];
+let today=-1;
+try{today=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay()}catch(e){}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===today?'today':''}"><td>${H[i][0]}${i===today?' (today)':''}</td><td>${H[i][1]||'Closed'}</td></tr>`).join('');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const d=new Date();document.getElementById('fd').min=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const f=document.getElementById('f'),done=document.getElementById('done');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('fn').value.trim(),p=document.getElementById('fp').value.trim(),dt=document.getElementById('fd').value;
+  done.style.display='block';
+  if(!n||!p||!dt){done.textContent='Almost there. Please add your name, phone number and a preferred date.';return}
+  const nice=new Date(dt+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  done.innerHTML=`<b>Thank you, ${esc(n.split(' ')[0])}.</b> This is a demo, so nothing was sent. On the real site, our team would call ${esc(p)} to confirm a ${esc(document.getElementById('ft').value.toLowerCase())} around ${esc(nice)}. Take care!`;
+});
+}
+</script>
+</body>
+</html>
