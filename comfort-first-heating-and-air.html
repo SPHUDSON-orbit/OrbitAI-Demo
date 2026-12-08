@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comfort First Heating &amp; Air · Exton, PA</title>
+<meta name="description" content="Comfort First Heating & Air: heating, air conditioning, boilers, ductless systems and water heaters in Exton and Chester County, PA. Call Owen any time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2b3d; --teal:#127b8a; --teal-l:#e3f3f4; --warm:#f26b2a; --warm-d:#d4561a; --sun:#ffb347;
+  --bg:#f8fafb; --ink:#14232e; --mute:#5b6b76; --line:#dde5ea; --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:12px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(56px,7vw,96px) 0}
+.eyebrow{font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;display:block}
+.lead{color:var(--mute);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font:700 16px Outfit,sans-serif;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.btn.hot{background:var(--warm);color:#fff}.btn.hot:hover{background:var(--warm-d);transform:translateY(-1px)}
+.btn.line{box-shadow:inset 0 0 0 2px var(--navy);color:var(--navy)}.btn.line:hover{background:var(--navy);color:#fff}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* demo bar */
+.demo{background:#0b0f15;color:#c9d4e3;font:500 14px/1.4 system-ui,sans-serif;border-bottom:1px solid #1f2a38}
+.demo .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-top:10px;padding-bottom:10px}
+.demo a{color:#fff;text-decoration:none;font-weight:700}.demo a b{color:#1e90e6}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(248,250,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:12px 26px;flex-wrap:wrap;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font:800 20px Outfit,sans-serif;display:block;line-height:1}
+.logo small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.links{display:flex;gap:4px 22px;flex-wrap:wrap;font-weight:500;font-size:15px}
+.links a{text-decoration:none;color:var(--mute);padding:6px 0}.links a:hover{color:var(--ink)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}}
+
+/* hero */
+.hero{background:radial-gradient(700px 380px at 90% 10%,rgba(255,179,71,.22),transparent 70%),radial-gradient(700px 420px at 0% 100%,rgba(18,123,138,.14),transparent 70%),var(--bg);padding-top:clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800}
+.hero h1 span{color:var(--warm)}
+.hero p{font-size:19px;color:var(--mute);max-width:46ch;margin:18px 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.badge{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--navy)}
+.art{position:relative}
+.art svg{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 30px 60px -36px rgba(15,43,61,.55)}
+.chat{position:absolute;right:-10px;bottom:-22px;max-width:300px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 20px 40px -22px rgba(15,43,61,.5)}
+.chat b{display:flex;align-items:center;gap:8px;font:700 14px Outfit,sans-serif}
+.chat b i{width:9px;height:9px;border-radius:50%;background:#2fb36b;box-shadow:0 0 0 4px rgba(47,179,107,.2);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.chat p{font-size:15px;margin-top:6px}
+@media(max-width:600px){.chat{position:static;margin-top:14px;max-width:none}}
+
+/* safety strip */
+.safety{background:var(--navy);color:#fff;padding:16px 0}
+.safety .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;font-size:16px}
+.safety b{display:inline-flex;align-items:center;gap:8px;color:var(--sun)}
+
+/* owen */
+.owen .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:900px){.owen .wrap{grid-template-columns:minmax(0,1fr)}}
+.helps{display:grid;gap:12px;margin-top:22px}
+.help{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--teal-l);color:var(--teal);font:800 18px Outfit,sans-serif}
+.help h3{font-size:18px;margin-bottom:2px}.help p{font-size:15.5px;color:var(--mute)}
+.promise{background:linear-gradient(160deg,var(--navy),#18445e);color:#e8f1f5;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.promise h3{font-size:24px;color:#fff;margin-bottom:14px}
+.promise ul{list-style:none;display:grid;gap:11px}
+.promise li{padding-left:28px;position:relative}
+.promise li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;border:3px solid var(--sun)}
+.promise .quote{margin-top:20px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.08);font-style:italic}
+
+/* services */
+.svc{background:var(--teal-l)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(15,43,61,.45)}
+.card svg{width:42px;height:42px;margin-bottom:12px}
+.card h3{font-size:21px;margin-bottom:6px}.card p{color:var(--mute);font-size:15.5px}
+
+/* plan */
+.plan .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.plan .wrap{grid-template-columns:minmax(0,1fr)}}
+.perks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.perks{grid-template-columns:minmax(0,1fr)}}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.perk .big{font:800 34px Outfit,sans-serif;color:var(--warm)}
+.perk p{font-size:15px;color:var(--mute)}
+.checks{list-style:none;display:grid;gap:10px;margin:18px 0 26px}
+.checks li{padding-left:30px;position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--teal);color:#fff;font-size:12px;display:grid;place-items:center;font-weight:700;margin-top:3px}
+
+/* deals */
+.deals{background:var(--navy);color:#e8f1f5}
+.deals h2{color:#fff}.deals .lead{color:#b9cad4}
+.deal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}
+.deal{border:1px dashed rgba(255,179,71,.6);border-radius:18px;padding:24px;background:rgba(255,255,255,.04)}
+.deal .tag{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sun)}
+.deal h3{font-size:24px;color:#fff;margin:8px 0}
+.deal p{font-size:15.5px;color:#c9d7df}
+
+/* area */
+.area .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:900px){.area .wrap{grid-template-columns:minmax(0,1fr)}}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.towns span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
+.towns span.home{background:var(--warm);border-color:var(--warm);color:#fff;font-weight:600}
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.brands div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;font:700 16px Outfit,sans-serif;color:var(--navy)}
+
+/* faq */
+.faq{background:var(--teal-l)}
+.faq .wrap{max-width:880px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:10px}
+summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:12px;font:400 26px Outfit,sans-serif;color:var(--warm);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 20px 18px;color:var(--mute)}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
+td{padding:12px 18px;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.today td{background:#fff3ea;font-weight:700}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin-top:12px}
+.contact dt{color:var(--mute)}
+
+/* cta */
+.cta{background:linear-gradient(120deg,var(--warm),#f5933f);color:#fff;border-radius:28px;padding:clamp(36px,5vw,60px) 24px;text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.95;max-width:52ch;margin:8px auto 24px}
+.cta .num{display:block;font:800 clamp(34px,5vw,52px) Outfit,sans-serif;text-decoration:none;margin-bottom:20px}
+.cta .btn{background:#fff;color:var(--warm-d)}.cta .btn:hover{background:var(--navy);color:#fff}
+
+footer{background:var(--navy);color:#b9cad4;padding:32px 0;font-size:14px}
+footer .wrap{display:grid;gap:10px}
+footer .top{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font:700 18px Outfit,sans-serif}
+</style>
+</head>
+<body>
+
+<div class="demo"><div class="wrap">
+  <a href="index.html">&larr; Orbit<b>AI</b> demos</a>
+  <span style="opacity:.75">You're viewing the HVAC demo · AI receptionist: Owen</span>
+</div></div>
+
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f2b3d"/><path d="M20 8c-4 6-8 9.5-8 14.5A8 8 0 0 0 20 30.5" fill="none" stroke="#f26b2a" stroke-width="3" stroke-linecap="round"/><path d="M20 30.5a8 8 0 0 0 8-8M20 14v4M15.5 22.5h-2M26.5 22.5h-2M20 27v2" stroke="#7fd3dc" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span><b>Comfort First</b><small>Heating &amp; Air</small></span>
+  </a>
+  <div class="links"><a href="#owen">Meet Owen</a><a href="#services">Services</a><a href="#plan">Maintenance plan</a><a href="#specials">Specials</a><a href="#faq">FAQ</a><a href="#visit">Hours</a></div>
+  <a class="btn hot" href="#call">Call (610) 756-0466</a>
+</nav></div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="eyebrow">Exton · Chester County, PA</span>
+    <h1>Feel at home in <span>every season.</span></h1>
+    <p>Heating, cooling, boilers and water heaters from a family-owned team. Call any time and Owen, our receptionist, will book your visit, answer your questions, or get you to our team.</p>
+    <div class="row"><a class="btn hot" href="#call">Book a free estimate</a><a class="btn line" href="#services">See our services</a></div>
+    <div class="badges"><span class="badge">24/7 live answering</span><span class="badge">Same-day service available</span><span class="badge">Free in-home estimates</span><span class="badge">Financing available</span></div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a cozy house with a thermostat showing a comfortable temperature">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfeef1"/><stop offset=".55" stop-color="#fdf1e3"/><stop offset="1" stop-color="#ffd9b8"/></linearGradient>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3f6"/></linearGradient>
+      </defs>
+      <rect width="560" height="440" fill="url(#sky)"/>
+      <circle cx="460" cy="86" r="42" fill="#ffb347" opacity=".9"/>
+      <g fill="#ffffff" opacity=".9"><ellipse cx="120" cy="80" rx="44" ry="14"/><ellipse cx="150" cy="70" rx="30" ry="14"/><ellipse cx="380" cy="150" rx="36" ry="11"/></g>
+      <rect y="360" width="560" height="80" fill="#9fd3a8"/><rect y="360" width="560" height="8" fill="#86c294"/>
+      <path d="M110 210 L280 96 L450 210Z" fill="#0f2b3d"/>
+      <rect x="140" y="204" width="280" height="160" fill="url(#wall)"/>
+      <rect x="370" y="120" width="30" height="62" fill="#c94d1a"/>
+      <g stroke="#cfd9df" stroke-width="2" fill="none"><path d="M376 112c4-10-4-14 0-24M392 112c4-10-4-14 0-24" stroke="#ffffff" opacity=".8"/></g>
+      <rect x="250" y="270" width="60" height="94" rx="6" fill="#127b8a"/><circle cx="298" cy="318" r="4" fill="#ffd9b8"/>
+      <g fill="#ffe2a8" stroke="#0f2b3d" stroke-width="3"><rect x="164" y="236" width="62" height="50" rx="6"/><rect x="334" y="236" width="62" height="50" rx="6"/></g>
+      <path d="M195 236v50M164 261h62M365 236v50M334 261h62" stroke="#0f2b3d" stroke-width="3"/>
+      <rect x="430" y="300" width="70" height="60" rx="8" fill="#dfe7ec" stroke="#0f2b3d" stroke-width="3"/>
+      <g stroke="#0f2b3d" stroke-width="2.5"><path d="M440 312h50M440 322h50M440 332h50M440 342h50"/></g>
+      <circle cx="465" cy="330" r="14" fill="none" stroke="#127b8a" stroke-width="3"/>
+      <g transform="translate(46 250)">
+        <rect width="88" height="88" rx="22" fill="#ffffff" stroke="#0f2b3d" stroke-width="3"/>
+        <circle cx="44" cy="44" r="30" fill="none" stroke="#e3f3f4" stroke-width="8"/>
+        <path d="M44 14a30 30 0 0 1 28 19" fill="none" stroke="#f26b2a" stroke-width="8" stroke-linecap="round"/>
+        <text x="44" y="51" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="20" fill="#0f2b3d">70°</text>
+      </g>
+    </svg>
+    <div class="chat"><b><i></i>Owen · answering now</b><p>“Hey, thanks for calling Comfort First Heating &amp; Air. This is Owen. What can I do for you?”</p></div>
+  </div>
+</div></section>
+
+<div class="safety" role="note"><div class="wrap">
+  <b>Smell gas or burning, or is a carbon monoxide alarm going off?</b>
+  <span>Get everyone out of the house and call 911. For no heat or no AC, call us and tell Owen it's urgent.</span>
+</div></div>
+
+<section class="owen" id="owen"><div class="wrap">
+  <div>
+    <span class="eyebrow">Your first call</span>
+    <h2>Meet Owen, our receptionist</h2>
+    <p class="lead">Owen is our virtual receptionist. He's laid-back, friendly and on top of it, and he picks up around the clock.</p>
+    <div class="helps">
+      <div class="help"><div class="ico">1</div><div><h3>Book a visit or free estimate</h3><p>Tell him what you need, pick a day and time, and he'll text you a confirmation with your confirmation number.</p></div></div>
+      <div class="help"><div class="ico">2</div><div><h3>Cancel an appointment</h3><p>Have your confirmation number handy. Owen looks it up, checks it with you, and texts you once it's cancelled.</p></div></div>
+      <div class="help"><div class="ico">3</div><div><h3>Answer your questions</h3><p>Service area, hours, brands, financing, maintenance plans and specials, straight from our own answers.</p></div></div>
+      <div class="help"><div class="ico">4</div><div><h3>Get you to our team</h3><p>Urgent problems like no heat or no AC go straight to the team. If no one's free, he'll take a message.</p></div></div>
+    </div>
+  </div>
+  <aside class="promise">
+    <h3>Owen's promise</h3>
+    <ul>
+      <li>Relaxed, friendly and patient on every call</li>
+      <li>Answers questions the way our team wrote them, and never makes things up</li>
+      <li>Never guesses at prices, repair costs or arrival times</li>
+      <li>Only tells you you're booked or cancelled once it's really done</li>
+      <li>Leaves diagnosing to our factory-trained technicians</li>
+    </ul>
+    <p class="quote">“Good question, but I don't have that info. I can connect you with our team or take a message so they can get back to you.”</p>
+  </aside>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <span class="eyebrow">What we do</span>
+  <h2>Heating, cooling and hot water</h2>
+  <p class="lead">From a quick repair to a brand-new system, our factory-trained technicians handle it.</p>
+  <div class="cards">
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#fff0e6"/><path d="M21 9c-4 6-7 9-7 14a7 7 0 0 0 14 0c0-3-2-5-3-7-1 3-2 4-4 4 1-4 1-7 0-11z" fill="#f26b2a"/></svg><h3>Heating &amp; heat pumps</h3><p>Furnaces and heat pumps installed, repaired and tuned up so you stay warm all winter.</p></div>
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#e3f3f4"/><path d="M21 9v24M11 15l20 12M31 15L11 27" stroke="#127b8a" stroke-width="3" stroke-linecap="round"/></svg><h3>Air conditioning</h3><p>AC installation, repair and maintenance to keep summers cool and comfortable.</p></div>
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#fff0e6"/><rect x="13" y="10" width="16" height="22" rx="3" fill="none" stroke="#f26b2a" stroke-width="3"/><path d="M17 16h8M17 21h8" stroke="#f26b2a" stroke-width="3" stroke-linecap="round"/></svg><h3>Boilers</h3><p>Boiler service and replacement for steady, even heat.</p></div>
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#e3f3f4"/><rect x="9" y="14" width="24" height="10" rx="3" fill="none" stroke="#127b8a" stroke-width="3"/><path d="M14 28c1 2 1 3 0 5M21 28c1 2 1 3 0 5M28 28c1 2 1 3 0 5" stroke="#127b8a" stroke-width="2.6" stroke-linecap="round"/></svg><h3>Ductless systems</h3><p>Ductless heating and cooling for rooms and homes without ductwork.</p></div>
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#fff0e6"/><rect x="14" y="9" width="14" height="24" rx="5" fill="none" stroke="#f26b2a" stroke-width="3"/><path d="M21 15c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z" fill="#f26b2a"/></svg><h3>Water heaters</h3><p>Traditional and tankless water heaters, including water heater replacement.</p></div>
+    <div class="card"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#e3f3f4"/><path d="M13 22l5 5 11-12" fill="none" stroke="#127b8a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Preventative maintenance</h3><p>Seasonal tune-ups and inspections that keep your system running safely and efficiently.</p></div>
+  </div>
+</div></section>
+
+<section class="plan" id="plan"><div class="wrap">
+  <div>
+    <span class="eyebrow">Maintenance plan</span>
+    <h2>Twice a year keeps the trouble away</h2>
+    <p class="lead">We recommend servicing twice a year: once in the spring for cooling and once in the fall for heating.</p>
+    <ul class="checks">
+      <li>Seasonal inspections of your heating and air conditioning systems</li>
+      <li>Professional cleaning and tune-ups of key components</li>
+      <li>Performance and safety checks, including airflow and safety controls</li>
+      <li>Priority service scheduling</li>
+    </ul>
+    <a class="btn hot" href="#call">Call to join the plan</a>
+  </div>
+  <div class="perks">
+    <div class="perk"><div class="big">15%</div><p>off repairs, parts and labor, including duct and dryer vent cleaning</p></div>
+    <div class="perk"><div class="big">$500</div><p>off a full system replacement for the length of the annual contract</p></div>
+    <div class="perk"><div class="big">First</div><p>in line with priority scheduling, especially in peak heating and cooling seasons</p></div>
+    <div class="perk"><div class="big">Moves</div><p>with you: the plan is fully transferable to any address in our service area</p></div>
+  </div>
+</div></section>
+
+<section class="deals" id="specials"><div class="wrap">
+  <span class="eyebrow" style="color:var(--sun)">Specials</span>
+  <h2>Ways to save</h2>
+  <p class="lead">Mention a special when you book with Owen.</p>
+  <div class="deal-grid">
+    <div class="deal"><span class="tag">New customers · Limited time</span><h3>Free diagnostic</h3><p>A $59 value, free when you go ahead with the recommended repairs during regular service hours.</p></div>
+    <div class="deal"><span class="tag">First responders</span><h3>10% off service labor</h3><p>For active and retired law enforcement, firefighters including volunteers, EMTs, paramedics and other emergency response personnel. Show a department ID, badge or other proof of service to the technician. Can't be combined with other offers.</p></div>
+    <div class="deal"><span class="tag">Everyone</span><h3>Free in-home estimates</h3><p>And flexible financing with competitive rates and quick, simple approval. Our expert walks you through the options at your estimate.</p></div>
+  </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap">
+  <div>
+    <span class="eyebrow">Service area</span>
+    <h2>Local to Chester County</h2>
+    <p class="lead">We serve West Chester and Chester County, Pennsylvania. If your town isn't listed, give us a call, because we likely service it.</p>
+    <div class="towns"><span class="home">Exton</span><span>West Chester</span><span>Downingtown</span><span>Lionville</span><span>Chester Springs</span><span>Malvern</span><span>Paoli</span><span>Berwyn</span><span>Devon</span><span>Wayne</span><span>Phoenixville</span><span>Coatesville</span></div>
+  </div>
+  <div>
+    <span class="eyebrow">Brands</span>
+    <h2>Brands we install and service</h2>
+    <p class="lead">Our technicians are factory-trained on top HVAC brands.</p>
+    <div class="brands"><div>Amana</div><div>Bradford White</div><div>Goodman</div><div>Lennox</div><div>Mitsubishi</div><div>Rheem</div><div>RunTru by Trane</div><div>Weil-McLain boilers</div></div>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <span class="eyebrow">Questions</span>
+  <h2>Frequently asked questions</h2>
+  <details open><summary>Do you offer free estimates?</summary><p>Yes. We offer free in-home estimates.</p></details>
+  <details><summary>Are you available for emergency service?</summary><p>We have a 24/7 live answering service, same-day service is available, and we provide service 365 days a year.</p></details>
+  <details><summary>What are your hours?</summary><p>Our hours are Monday through Friday, 8 a.m. to 6 p.m., and Saturday and Sunday, 8 a.m. to 2 p.m.</p></details>
+  <details><summary>Do you offer financing?</summary><p>Yes. We offer flexible payment plans with competitive rates and quick, simple approval. It starts with a free in-home estimate, where our expert reviews your needs and walks you through the financing options. Once you're approved, we schedule your installation or service.</p></details>
+  <details><summary>How often should I have my HVAC system serviced?</summary><p>We recommend servicing twice a year: once in the spring for cooling and once in the fall for heating.</p></details>
+  <details><summary>Are you licensed and insured?</summary><p>Yes. We're fully licensed and insured, our Pennsylvania Home Improvement Contractor license number is PA000000, and we're a BBB Accredited Business.</p></details>
+  <details><summary>Do you work on tankless water heaters?</summary><p>Yes. We work on both traditional and tankless water heaters, including water heater replacement.</p></details>
+  <details><summary>How long have you been in business?</summary><p>Comfort First Heating &amp; Air has been serving the area since 2003. We're a family-owned and operated, independent company based in Exton.</p></details>
+  <details><summary>How do I schedule service or an estimate?</summary><p>Call us at (610) 756-0466, or request service on our website.</p></details>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div>
+    <h2>Hours</h2>
+    <p class="lead">Eastern time. Owen answers 24/7.</p>
+    <table><tbody id="hrs"></tbody></table>
+  </div>
+  <div class="contact">
+    <h2 style="font-size:30px">Visit or call</h2>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+16107560466" style="color:var(--warm-d);font-weight:700;white-space:nowrap">(610) 756-0466</a></dd>
+      <dt>Address</dt><dd>325 Commerce Park Boulevard<br>Exton, PA 19341</dd>
+      <dt>After hours</dt><dd>Owen can book a visit, answer questions or take a message. If you smell gas, get out and call 911.</dd>
+      <dt>License</dt><dd>PA HIC #PA000000 · Licensed and insured</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section id="call" style="padding-top:0"><div class="wrap">
+  <div class="cta">
+    <span class="eyebrow" style="color:#fff3e6">Call Comfort First</span>
+    <h2>Owen's ready when you are</h2>
+    <p>Book a service visit or free estimate, cancel an appointment, ask a question, or reach our team.</p>
+    <a class="num" href="tel:+16107560466">(610) 756-0466</a>
+    <a class="btn" href="tel:+16107560466">Call now</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="top">
+    <b>Comfort First Heating &amp; Air</b>
+    <span>325 Commerce Park Boulevard, Exton, PA 19341 · (610) 756-0466</span>
+    <span>Mock website for demo purposes</span>
+  </div>
+  <small style="opacity:.75">Comfort First Heating &amp; Air is a fictional business created for an Orbit AI demo. The license number shown is a placeholder.</small>
+</div></footer>
+
+<script>
+{
+  const H=[["Sunday","8:00 am – 2:00 pm"],["Monday","8:00 am – 6:00 pm"],["Tuesday","8:00 am – 6:00 pm"],["Wednesday","8:00 am – 6:00 pm"],["Thursday","8:00 am – 6:00 pm"],["Friday","8:00 am – 6:00 pm"],["Saturday","8:00 am – 2:00 pm"]];
+  let today=-1;
+  try{today=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})).getDay()}catch(e){}
+  document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===today?'today':''}"><td>${H[i][0]}${i===today?' (today)':''}</td><td>${H[i][1]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
