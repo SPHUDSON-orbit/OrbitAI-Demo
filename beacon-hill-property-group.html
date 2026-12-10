@@ -30,6 +30,17 @@ a{color:inherit}.btn{display:inline-flex;align-items:center;justify-content:cent
 <body>
 
 <style>
+.demo-bar{background:#0d1117;color:#cfd8e3;font:500 14px "Public Sans",system-ui,sans-serif;padding:8px max(5vw,16px)}
+.demo-bar .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.demo-bar a{display:inline-flex;align-items:center;gap:8px;min-height:36px;color:#fff;text-decoration:none;font-weight:600}
+.demo-bar a:hover{color:#5fb4f2}.demo-bar span{color:#93a1b5}
+</style>
+<div class="demo-bar"><div class="wrap">
+  <a href="index.html"><span aria-hidden="true" style="color:#1e90e6">←</span> Back to Orbit AI demos</a>
+  <span>Demo site · call Claire at (475) 221-4190</span>
+</div></div>
+
+<style>
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px max(5vw,16px)}
 .logo{display:flex;align-items:center;gap:10px;font:700 19px Fraunces,Georgia,serif;text-decoration:none;margin-right:auto}
@@ -369,6 +380,7 @@ footer b{color:#fff;font:700 18px Fraunces,serif}
   <span>412 Beacon Commons Drive, Suite 200, Doylestown, PA 18901 · <span style="white-space:nowrap">(475) 221-4190</span></span>
   <span>Mon–Fri, 9 a.m.–5 p.m. Eastern · Emergency maintenance 24/7</span>
   <span>Equal Housing Opportunity · Mock website for demo purposes</span>
+  <a href="index.html" style="color:#fff;font-weight:600">← Back to Orbit AI demos</a>
 </div></footer>
 
 <script>
